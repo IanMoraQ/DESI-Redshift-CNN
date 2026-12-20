@@ -1,0 +1,17 @@
+# Generated data (too large for GitHub, see data/README.md)
+data/*.npy
+data/*.npz
+
+# Trained models
+models/*.joblib
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editors and operating system
+.vscode/
+.DS_Store
+Thumbs.db
